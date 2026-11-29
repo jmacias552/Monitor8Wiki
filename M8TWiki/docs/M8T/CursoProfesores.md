@@ -5,14 +5,16 @@
 [Planta de Hidroalquilacion de Tolueno/Gemelos Digitales Monitor8_V0.pptx](planta-de-hidroalquilacion-de-tolueno-gemelos-digitales-monitor8_v0pptx.md)
 
 ## Plantas desarrolladas
-||Planta||Nombre||Estado Actual||Mejoras previstas |
+|Planta|Nombre|Estado Actual|Mejoras previstas |
+|----------------|------------------------------|---------------------|-----------|
 | [Planta de Hidroalquilacion de Tolueno](Planta+de+Hidroalquilacion+de+Tolueno.md) | hda_1 | Operativa |
 
 ## Plantas en desarrollo
-||Planta||Nombre||Estado Actual||Fecha estimada |
-|[Planta de Tratamiento AARR](Planta+de+Tratamiento+AARR.md)|ptar_1|En desarrollo|Julio 2023 |
-|[Planta de Fabricación de Cerveza](Planta+de+Fabricaci%C3%B3n+de+Cerveza.md)|ptar_1|En desarrollo|Julio 2023 |
-|[Planta de Fabricación de Biodiésel](Planta+de+Fabricaci%C3%B3n+de+Biodi%C3%A9sel.md)|ptar_1|En desarrollo|Julio 2023 |
+|Planta|Nombre|Estado Actual|Fecha estimada |
+|-----------|-------------|---------------|------------|
+|[Planta de Tratamiento AARR](Planta+de+Tratamiento+AARR.md)|ptar_1|En desarrollo|Julio 2027 |
+|[Planta de Fabricación de Cerveza](Planta+de+Fabricaci%C3%B3n+de+Cerveza.md)|ptar_1|En desarrollo|Julio 2027 |
+|[Planta de Fabricación de Biodiésel](Planta+de+Fabricaci%C3%B3n+de+Biodi%C3%A9sel.md)|ptar_1|En desarrollo|Julio 2027 |
 
 ## Organización de las prácticas
 [ManualTrainer](ManualTrainer/)
@@ -31,7 +33,9 @@ http://hda.servehttp.com:8080/hda_1
 
 # Navegación y Roles
 Existen, entre otros, los nombres de usuario y Rol siguientes:
-||Nombre||Rol||Información a la que accede |
+
+|Nombre|Rol|Información a la que accede |
+|---------|------------|----------------------|
 |CAMPO|Operador de Campo|Instrumentación remota |
 |PANEL|Operador de DCS o Panel|Instrumentos y actuadores locales |
 |PLANIFICADOR|Jefe de Planificación y Logística|gestión administrativa de Terminales |
